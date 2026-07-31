@@ -8,6 +8,7 @@ Playwright + Python smoke tests for digikala.com
 - Python 3.12+
 
 # Quick Start
+Just run this in the CLI
 
 ```bash
 git clone https://github.com/Newsha456/taline-digitest.git && cd taline-digitest && chmod +x setup.sh && ./setup.sh
