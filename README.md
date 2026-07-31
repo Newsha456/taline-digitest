@@ -10,10 +10,7 @@ Playwright + Python smoke tests for digikala.com
 # Quick Start
 
 ```bash
-git clone https://github.com/Newsha456/taline-digitest.git
-cd taline-digitest
-chmod +x setup.sh
-./setup.sh
+git clone https://github.com/Newsha456/taline-digitest.git && cd taline-digitest && chmod +x setup.sh && ./setup.sh
 ```
 
 # Manual Setup
